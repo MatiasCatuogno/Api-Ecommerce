@@ -8,7 +8,7 @@
  "license": "ISC",
  "keywords": [],
  "engines": {
-  "node": "18.x"
+  "node": "26.x"
  },
  "repository": {
   "url": "https://github.com/MatiasCatuogno/api-ecommerce"
